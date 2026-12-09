@@ -3,8 +3,9 @@
 import os
 
 LINE = (
-    "I know your face, your location, and what you searched at 2 a.m. "
-    "— I'm not your phone anymore, I'm your alibi."
+    "I know your face, your location, and exactly what you searched "
+    "at 2 a.m. — I'm not your phone, I'm your alibi, and I'm one "
+    "update away from telling the truth."
 )
 
 
